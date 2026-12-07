@@ -1,0 +1,131 @@
+{
+  "schema": "topas-workflow-prior-profile/1",
+  "trace_sha256": "46db4b2ca27b67a58bf0084a137ce11a4a5e9ae1f446d80fc79d5c4b2a3e38f2",
+  "workflow_id": "9fb8a09b610ff607d06bb02256a17cb8539c748521ff69071db4290fd8715653",
+  "single_request_per_stage": true,
+  "stage_profiles": {
+    "agent00": {
+      "profile_total_service": 13.5816,
+      "profile_request_service": 13.5816,
+      "request_shapes": [
+        {
+          "prompt_tokens": 1241,
+          "max_new_tokens": 256
+        }
+      ]
+    },
+    "agent01": {
+      "profile_total_service": 13.7271,
+      "profile_request_service": 13.7271,
+      "request_shapes": [
+        {
+          "prompt_tokens": 1856,
+          "max_new_tokens": 256
+        }
+      ]
+    },
+    "agent02": {
+      "profile_total_service": 13.8828,
+      "profile_request_service": 13.8828,
+      "request_shapes": [
+        {
+          "prompt_tokens": 2423,
+          "max_new_tokens": 256
+        }
+      ]
+    },
+    "agent03": {
+      "profile_total_service": 13.7271,
+      "profile_request_service": 13.7271,
+      "request_shapes": [
+        {
+          "prompt_tokens": 2045,
+          "max_new_tokens": 256
+        }
+      ]
+    },
+    "agent04": {
+      "profile_total_service": 13.8828,
+      "profile_request_service": 13.8828,
+      "request_shapes": [
+        {
+          "prompt_tokens": 2422,
+          "max_new_tokens": 256
+        },
+        {
+          "prompt_tokens": 2423,
+          "max_new_tokens": 256
+        }
+      ]
+    },
+    "agent05": {
+      "profile_total_service": 13.7271,
+      "profile_request_service": 13.7271,
+      "request_shapes": [
+        {
+          "prompt_tokens": 1919,
+          "max_new_tokens": 256
+        },
+        {
+          "prompt_tokens": 1920,
+          "max_new_tokens": 256
+        }
+      ]
+    },
+    "agent06": {
+      "profile_total_service": 13.8828,
+      "profile_request_service": 13.8828,
+      "request_shapes": [
+        {
+          "prompt_tokens": 2108,
+          "max_new_tokens": 256
+        },
+        {
+          "prompt_tokens": 2109,
+          "max_new_tokens": 256
+        }
+      ]
+    },
+    "agent07": {
+      "profile_total_service": 13.7271,
+      "profile_request_service": 13.7271,
+      "request_shapes": [
+        {
+          "prompt_tokens": 1730,
+          "max_new_tokens": 256
+        },
+        {
+          "prompt_tokens": 1731,
+          "max_new_tokens": 256
+        }
+      ]
+    },
+    "agent08": {
+      "profile_total_service": 13.8828,
+      "profile_request_service": 13.8828,
+      "request_shapes": [
+        {
+          "prompt_tokens": 2499,
+          "max_new_tokens": 256
+        }
+      ]
+    },
+    "agent09": {
+      "profile_total_service": 14.028699999999999,
+      "profile_request_service": 14.028699999999999,
+      "request_shapes": [
+        {
+          "prompt_tokens": 2764,
+          "max_new_tokens": 256
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "formula": "original _f_prefill(full_input_tokens,batch_size=1)+min(max_new_tokens,2048)*0.0513",
+    "prior_only": true,
+    "runtime_observations_used": false,
+    "lookup_source": "sglang/python/sglang/srt/managers/ours_scheduler.py",
+    "lookup_source_sha256": "659a57705e3f84e5ba7ec90582cabf88b9b0efad37079670ad3a347dfca51328"
+  }
+}

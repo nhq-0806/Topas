@@ -1,0 +1,55 @@
+{
+  "schema": "topas-workflow-prior-profile/1",
+  "trace_sha256": "203dc745c3795996efc8de9c6c783cd5f497737b64a9c51a7191862613495cc2",
+  "workflow_id": "83ab5a798de221e418a36f48c056a836b0f8f10fe3cd0924455dbd521a3810a4",
+  "single_request_per_stage": true,
+  "stage_profiles": {
+    "agentA": {
+      "profile_total_service": 27.610699999999998,
+      "profile_request_service": 27.610699999999998,
+      "request_shapes": [
+        {
+          "prompt_tokens": 4515,
+          "max_new_tokens": 512
+        }
+      ]
+    },
+    "agentB": {
+      "profile_total_service": 27.7496,
+      "profile_request_service": 27.7496,
+      "request_shapes": [
+        {
+          "prompt_tokens": 5020,
+          "max_new_tokens": 512
+        }
+      ]
+    },
+    "agentC": {
+      "profile_total_service": 27.7496,
+      "profile_request_service": 27.7496,
+      "request_shapes": [
+        {
+          "prompt_tokens": 5020,
+          "max_new_tokens": 512
+        }
+      ]
+    },
+    "agentD": {
+      "profile_total_service": 27.8779,
+      "profile_request_service": 27.8779,
+      "request_shapes": [
+        {
+          "prompt_tokens": 5533,
+          "max_new_tokens": 512
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "formula": "original _f_prefill(full_input_tokens,batch_size=1)+min(max_new_tokens,2048)*0.0513",
+    "prior_only": true,
+    "runtime_observations_used": false,
+    "lookup_source": "sglang/python/sglang/srt/managers/ours_scheduler.py",
+    "lookup_source_sha256": "659a57705e3f84e5ba7ec90582cabf88b9b0efad37079670ad3a347dfca51328"
+  }
+}
